@@ -1,0 +1,41 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button [defaultHref]="'/detalhes-chamado/' + (chamado?.id || '')" text="" icon="arrow-back-outline"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Atualizar Status</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="page-content">
+  <div class="form-container" *ngIf="chamado">
+
+    <div class="form-card">
+      <h2 class="form-title">
+        <ion-icon name="sync-outline"></ion-icon>
+        Chamado #{{ chamado.id }}
+      </h2>
+      <p class="form-subtitle">{{ chamado.titulo }}</p>
+
+      <!-- Novo Status -->
+      <div class="field">
+        <ion-label class="field-label">Novo Status</ion-label>
+        <ion-select [(ngModel)]="novoStatus" interface="action-sheet" id="select-novo-status">
+          <ion-select-option *ngFor="let s of statusList" [value]="s">{{ s }}</ion-select-option>
+        </ion-select>
+      </div>
+
+      <!-- Observação -->
+      <div class="field">
+        <ion-label class="field-label">Observação do Atendimento</ion-label>
+        <ion-textarea [(ngModel)]="observacao" placeholder="Descreva a observação do atendimento..." rows="4" id="input-observacao"></ion-textarea>
+      </div>
+
+      <!-- Botão Salvar -->
+      <ion-button expand="block" (click)="salvar()" class="submit-btn" id="btn-salvar-status">
+        <ion-icon name="checkmark-circle-outline" slot="start"></ion-icon>
+        Salvar Alterações
+      </ion-button>
+    </div>
+  </div>
+</ion-content>

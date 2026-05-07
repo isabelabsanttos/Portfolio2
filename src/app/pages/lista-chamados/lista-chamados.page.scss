@@ -1,0 +1,101 @@
+.page-content {
+  --background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+}
+
+ion-toolbar {
+  --background: transparent;
+  --color: #fff;
+  --border-color: rgba(255,255,255,0.1);
+}
+
+.list-container {
+  padding: 16px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+
+  ion-icon {
+    font-size: 56px;
+    color: rgba(255, 255, 255, 0.2);
+  }
+
+  h3 {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 18px;
+    margin: 12px 0 4px;
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 14px;
+  }
+}
+
+.chamado-card {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  transition: transform 0.2s;
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.card-id {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge-status, .badge-prioridade {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.card-title {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 10px;
+
+  span {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    ion-icon {
+      font-size: 14px;
+    }
+  }
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

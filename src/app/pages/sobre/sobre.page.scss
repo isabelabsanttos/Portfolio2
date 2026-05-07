@@ -1,0 +1,162 @@
+.page-content {
+  --background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+}
+
+ion-toolbar {
+  --background: transparent;
+  --color: #fff;
+  --border-color: rgba(255,255,255,0.1);
+}
+
+.sobre-container {
+  padding: 16px;
+}
+
+.sobre-header {
+  text-align: center;
+  padding: 24px 0;
+
+  .logo-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    box-shadow: 0 8px 32px rgba(102, 126, 234, 0.4);
+
+    ion-icon {
+      font-size: 36px;
+      color: #fff;
+    }
+  }
+
+  h1 {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 6px;
+  }
+
+  .version {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 13px;
+  }
+}
+
+.info-card, .tech-card, .features-card {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: 14px;
+}
+
+.info-item {
+  display: flex;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  &:first-child {
+    padding-top: 0;
+  }
+
+  ion-icon {
+    font-size: 22px;
+    color: #667eea;
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .info-label {
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  .info-value {
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+}
+
+.tech-card, .features-card {
+  h3 {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    ion-icon {
+      color: #667eea;
+    }
+  }
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.tech-badge {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 13px;
+  font-weight: 500;
+
+  ion-icon {
+    font-size: 20px;
+    color: #667eea;
+  }
+}
+
+.features-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    &::before {
+      content: '✓';
+      color: #2ed573;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+}

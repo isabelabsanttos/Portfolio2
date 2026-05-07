@@ -1,0 +1,102 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/menu" text="" icon="arrow-back-outline"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Resumo dos Chamados</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="page-content">
+  <div class="resumo-container">
+
+    <!-- Cards de totais gerais -->
+    <div class="totais-row">
+      <div class="total-card">
+        <ion-icon name="document-text-outline" class="icon-chamados"></ion-icon>
+        <span class="total-numero">{{ totalChamados }}</span>
+        <span class="total-label">Chamados</span>
+      </div>
+      <div class="total-card">
+        <ion-icon name="people-outline" class="icon-tecnicos"></ion-icon>
+        <span class="total-numero">{{ totalTecnicos }}</span>
+        <span class="total-label">Técnicos</span>
+      </div>
+    </div>
+
+    <!-- Resumo por Status -->
+    <div class="section-card">
+      <h3 class="section-title">
+        <ion-icon name="flag-outline"></ion-icon>
+        Por Status
+      </h3>
+
+      <div class="stat-row">
+        <div class="stat-label">
+          <span class="dot" style="background: #ffa502;"></span>
+          Aberto
+        </div>
+        <span class="stat-value">{{ totalAbertos }}</span>
+      </div>
+      <div class="stat-row">
+        <div class="stat-label">
+          <span class="dot" style="background: #1e90ff;"></span>
+          Em atendimento
+        </div>
+        <span class="stat-value">{{ totalEmAtendimento }}</span>
+      </div>
+      <div class="stat-row">
+        <div class="stat-label">
+          <span class="dot" style="background: #2ed573;"></span>
+          Concluído
+        </div>
+        <span class="stat-value">{{ totalConcluidos }}</span>
+      </div>
+      <div class="stat-row">
+        <div class="stat-label">
+          <span class="dot" style="background: #ff4757;"></span>
+          Cancelado
+        </div>
+        <span class="stat-value">{{ totalCancelados }}</span>
+      </div>
+    </div>
+
+    <!-- Resumo por Prioridade -->
+    <div class="section-card">
+      <h3 class="section-title">
+        <ion-icon name="alert-circle-outline"></ion-icon>
+        Por Prioridade
+      </h3>
+
+      <div class="stat-row">
+        <div class="stat-label">
+          <span class="dot" style="background: #2ed573;"></span>
+          Baixa
+        </div>
+        <span class="stat-value">{{ totalBaixa }}</span>
+      </div>
+      <div class="stat-row">
+        <div class="stat-label">
+          <span class="dot" style="background: #1e90ff;"></span>
+          Média
+        </div>
+        <span class="stat-value">{{ totalMedia }}</span>
+      </div>
+      <div class="stat-row">
+        <div class="stat-label">
+          <span class="dot" style="background: #ffa502;"></span>
+          Alta
+        </div>
+        <span class="stat-value">{{ totalAlta }}</span>
+      </div>
+      <div class="stat-row">
+        <div class="stat-label">
+          <span class="dot" style="background: #ff4757;"></span>
+          Urgente
+        </div>
+        <span class="stat-value">{{ totalUrgente }}</span>
+      </div>
+    </div>
+
+  </div>
+</ion-content>

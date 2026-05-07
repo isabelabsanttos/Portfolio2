@@ -1,0 +1,131 @@
+.page-content {
+  --background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+}
+
+ion-toolbar {
+  --background: transparent;
+  --color: #fff;
+  --border-color: rgba(255,255,255,0.1);
+}
+
+.list-container {
+  padding: 16px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+
+  ion-icon {
+    font-size: 56px;
+    color: rgba(255, 255, 255, 0.2);
+  }
+
+  h3 {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 18px;
+    margin: 12px 0 4px;
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 14px;
+  }
+}
+
+.tecnico-card {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f0c29;
+  flex-shrink: 0;
+
+  &.inativo {
+    background: linear-gradient(135deg, #636e72, #b2bec3);
+  }
+}
+
+.card-info {
+  flex: 1;
+
+  h3 {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 2px;
+  }
+
+  .especialidade {
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 13px;
+  }
+}
+
+.badge-situacao {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+
+  &.ativo {
+    background: rgba(46, 213, 115, 0.2);
+    color: #2ed573;
+  }
+
+  &.inativo {
+    background: rgba(255, 71, 87, 0.2);
+    color: #ff4757;
+  }
+}
+
+.card-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+
+  span {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    ion-icon {
+      font-size: 14px;
+    }
+  }
+
+  .card-id {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.3);
+  }
+}
+
+.card-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}

@@ -1,0 +1,45 @@
+<ion-content class="login-content">
+  <div class="login-container">
+
+    <!-- Logo e título -->
+    <div class="login-header">
+      <div class="logo-icon">
+        <ion-icon name="construct-outline"></ion-icon>
+      </div>
+      <h1>Controle de Chamados</h1>
+      <p>Sistema de Chamados Técnicos</p>
+    </div>
+
+    <!-- Formulário de login -->
+    <div class="login-card">
+      <div class="input-group">
+        <ion-icon name="person-outline" class="input-icon"></ion-icon>
+        <ion-input
+          [(ngModel)]="usuario"
+          placeholder="Usuário"
+          type="text"
+          class="login-input"
+          id="input-usuario">
+        </ion-input>
+      </div>
+
+      <div class="input-group">
+        <ion-icon name="lock-closed-outline" class="input-icon"></ion-icon>
+        <ion-input
+          [(ngModel)]="senha"
+          placeholder="Senha"
+          type="password"
+          class="login-input"
+          id="input-senha">
+        </ion-input>
+      </div>
+
+      <ion-button expand="block" (click)="login()" class="login-btn" id="btn-login">
+        <ion-icon name="log-in-outline" slot="start"></ion-icon>
+        Entrar
+      </ion-button>
+    </div>
+
+    <p class="login-footer">v1.0 &bull; Ionic/Angular</p>
+  </div>
+</ion-content>
